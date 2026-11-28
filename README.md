@@ -4,7 +4,7 @@ What makes an app succeed on the Google Play Store? This project cleans ~10.8K a
 
 **Tools:** Python, pandas, NumPy, SciPy, scikit-learn, Matplotlib, Seaborn, Jupyter
 
-> 📄 **Read the findings:** [`REPORT.md`](REPORT.md)  ·  📓 **Full analysis with code, outputs and charts:** [`notebooks/google_play_store_analysis.ipynb`](notebooks/google_play_store_analysis.ipynb)
+> 📄 **Read the findings:** [`REPORT.md`](REPORT.md)  ·  📓 **Full analysis with code, outputs and charts:** [`google_play_store_analysis.ipynb`](google_play_store_analysis.ipynb)
 
 ## Headline findings
 
@@ -33,7 +33,7 @@ What makes an app succeed on the Google Play Store? This project cleans ~10.8K a
 ├── data/
 │   ├── raw/                       # Original Kaggle CSVs + licence
 │   └── processed/                 # googleplaystore_clean.csv (9,659 unique apps)
-├── notebooks/
+├── 
 │   └── google_play_store_analysis.ipynb   # Narrative + code + outputs
 ├── src/
 │   └── analysis.py                # Same pipeline as a runnable script
@@ -50,7 +50,7 @@ cd <your-repo>
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-jupyter notebook notebooks/google_play_store_analysis.ipynb   # interactive
+jupyter notebook google_play_store_analysis.ipynb   # interactive
 # or
 python src/analysis.py                                         # regenerates data/processed, figures, tables
 ```
